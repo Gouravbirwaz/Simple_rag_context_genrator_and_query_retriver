@@ -1,0 +1,13 @@
+[project]
+name = "machine-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "faiss-cpu>=1.12.0",
+    "langchain>=0.3.27",
+    "numpy>=2.3.3",
+    "pymupdf>=1.26.4",
+    "sentence-transformers>=5.1.1",
+]
